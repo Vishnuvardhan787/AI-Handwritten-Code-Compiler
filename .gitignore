@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+
+*.pyc
+
+.cache/
+
+.idea/
+.vscode/
+
+*.jpg
+*.jpeg
+*.png
